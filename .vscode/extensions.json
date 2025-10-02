@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.black-formatter",
+    "ckolkman.vscode-postgres",
+    "ms-azuretools.vscode-docker",
+    "rangav.vscode-thunder-client",
+    "eamodio.gitlens",
+    "redhat.vscode-yaml",
+    "pkief.material-icon-theme",
+    "github.github-vscode-theme"
+  ]
+}

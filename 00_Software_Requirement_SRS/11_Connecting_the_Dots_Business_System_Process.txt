@@ -1,0 +1,25 @@
+FOR Innovation engine framework i am planning to have following 
+1) Collecting currnent problems and paint points of customers, markets,society,individual,corporates, developers etc. 
+problem , who is having that issue, it is good to solve or i will pay for it kind, severity etc. 
+2) Future upcoming problems - for example if everyone use own models and vectors like 1536, in future people will get hallucination and meanigless results when open ai vector is used by claudia and it dont understand or give bizzare results ( 2nd order problem) 
+3) Tech Dots Major Tech > AI ( Ai agents, Ai tools , Infra of AI ...etc ) , Robotics , Drone 
+4) Industries ( Energy,construction,tech,
+5) Success Stories of Dot come bubble and their mapping to 2025-2035 
+6) Bio mimicry - using analogy of species to generate new ideas based on analogies 
+7) News : ( Recent news and its implications for busineesses ) 
+8) Mega Trends : ( Trends>Niches> Market shift what has changed) 
+9) Failure case : What not to do , why it failed 
+10) Jobs to be displaced by AI and other techs and how it generate busness opportunity for example to displace the job of radiologist in medical AI need to give better analysis , cheaper and faster this become opportunity 
+11) Analogies : ( of People sucess in different filed ) 
+12) Generation : Genz , boomer , elder what are there habit patterns, requirements, 
+13)Arbitrage strategies ( cultural arbitrage,time arbitrage, geogriphical arbitrage , ndustrial arbitrage, copy others competitors ) 
+14)Gap Data : Analyze what others are doing sucessfully but still something missing , that missing is an opportunity 
+15) regulatory changes & policies ( example 50% tarrifs, reduced GST , new AI audit policies of EU ..etc ) 
+16) Phsychology ( FOMO, Pride , Ego ) 
+17) Connecting the above dots by Vector + Graph 
+18) Storing Ideas in a DB Storage and then Tagging it ,once the idea is generated it is then tagged for its dots ( industry,trend,niche,generation,what problem it solves,time to market etc etc) 
+19) Multiple version of idea are creating by applying lenses , second order effects. 
+20) Idea is scrutinized using inverse and devils advocate and feedback given to improve it. 
+21) Finally business plan is generated and execution strategy and asked for VC scruitiny,feedback given back 
+22) After VC passes Idea is passed on to AI Enterprises Multi AI -Being orchestra. 
+

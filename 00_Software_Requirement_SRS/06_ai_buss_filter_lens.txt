@@ -1,0 +1,14 @@
+That’s a brutal filter — and exactly the one needed to spot category creators, not category improvers.
+
+Let’s break this down with mental models:
+?? Mental Model Filter: Born-Only-Due-to-AI
+1. First-Principles Lens
+Could this have existed with cheap labor, software, or brute force — or is it only viable because of cognition-on-demand (LLMs, agents)?
+
+2. Zero-to-One Inversion
+If AI were removed from the world, would this idea even survive in a clunky, slow, or human-intensive way?
+
+3. System Chain Creation
+Is this idea part of a new value chain or ecosystem that only exists now that AI can generate, evaluate, and act?
+
+IDEAS THAT FAIL THE TEST (AI-enhanced, not AI-native)
